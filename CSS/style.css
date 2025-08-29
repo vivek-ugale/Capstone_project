@@ -1,0 +1,32 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.hero {
+  background-color: #f8f9fa;
+}
+
+.hero h2 {
+  font-size: 2rem;
+}
+
+.courses .card {
+  transition: transform 0.2s;
+}
+
+.courses .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+footer a {
+  text-decoration: none;
+  margin: 0 5px;
+}
+/* Custom container spacing */
+.page-container {
+  padding-left: 24px;
+  padding-right: 24px;
+}
